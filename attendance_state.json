@@ -1,61 +1,26 @@
 {
-  "last_percent": "80.27",
-  "last_checked_at": "2026-12-06 23:56:51",
+  "last_percent": "46.15",
+  "last_checked_at": "2026-12-14 18:34:23",
   "subjects": {
-    "Discrete Mathematics & Graph Theory": {
-      "held": 61,
-      "present": 46,
-      "percent": "75.4"
+    "Probability & Statistics": {
+      "held": 2,
+      "present": 1,
+      "percent": "50.0"
     },
-    "UHV 2 \u2013 understanding harmony and Ethical human conduct": {
-      "held": 62,
-      "present": 51,
-      "percent": "82.3"
+    "Database Management Systems": {
+      "held": 3,
+      "present": 1,
+      "percent": "33.3"
     },
-    "Digital Logic& Computer Organization": {
-      "held": 49,
-      "present": 38,
-      "percent": "77.6"
+    "Environmental Science": {
+      "held": 1,
+      "present": 1,
+      "percent": "100.0"
     },
-    "Advanced Data Structures & Algorithm Analysis": {
-      "held": 74,
-      "present": 55,
-      "percent": "74.3"
-    },
-    "Object Oriented Programming Through Java": {
-      "held": 78,
-      "present": 61,
-      "percent": "78.2"
-    },
-    "Advanced Data Structures & Algorithm Analysis Lab": {
-      "held": 45,
-      "present": 39,
-      "percent": "86.7"
-    },
-    "Object Oriented Programming Through Java Lab": {
-      "held": 36,
-      "present": 30,
-      "percent": "83.3"
-    },
-    "Python Programming": {
-      "held": 59,
-      "present": 48,
-      "percent": "81.4"
-    },
-    "ASSOCIATION": {
-      "held": 28,
-      "present": 24,
-      "percent": "85.7"
-    },
-    "SELF LEARNING": {
-      "held": 16,
-      "present": 14,
-      "percent": "87.5"
-    },
-    "Quantitative Aptitude": {
-      "held": 14,
-      "present": 13,
-      "percent": "92.9"
+    "Full Stack Development-I": {
+      "held": 3,
+      "present": 3,
+      "percent": "100.0"
     }
   }
 }
