@@ -1,20 +1,35 @@
 {
-  "last_percent": "46.15",
-  "last_checked_at": "2026-12-14 18:34:23",
+  "last_percent": "63.16",
+  "last_checked_at": "2026-12-15 15:16:46",
   "subjects": {
     "Probability & Statistics": {
-      "held": 2,
+      "held": 3,
+      "present": 2,
+      "percent": "66.7"
+    },
+    "Operating Systems": {
+      "held": 1,
       "present": 1,
-      "percent": "50.0"
+      "percent": "100.0"
     },
     "Database Management Systems": {
       "held": 3,
       "present": 1,
       "percent": "33.3"
     },
+    "Software Engineering": {
+      "held": 1,
+      "present": 1,
+      "percent": "100.0"
+    },
     "Environmental Science": {
       "held": 1,
       "present": 1,
+      "percent": "100.0"
+    },
+    "Operating Systems lab": {
+      "held": 3,
+      "present": 3,
       "percent": "100.0"
     },
     "Full Stack Development-I": {
