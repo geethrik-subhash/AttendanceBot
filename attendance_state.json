@@ -1,6 +1,6 @@
 {
-  "last_percent": "63.16",
-  "last_checked_at": "2026-12-15 15:16:46",
+  "last_percent": "66.67",
+  "last_checked_at": "2026-12-16 08:23:14",
   "subjects": {
     "Probability & Statistics": {
       "held": 3,
@@ -13,9 +13,9 @@
       "percent": "100.0"
     },
     "Database Management Systems": {
-      "held": 3,
+      "held": 2,
       "present": 1,
-      "percent": "33.3"
+      "percent": "50.0"
     },
     "Software Engineering": {
       "held": 1,
