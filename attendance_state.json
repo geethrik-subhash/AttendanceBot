@@ -1,7 +1,12 @@
 {
-  "last_percent": "77.78",
-  "last_checked_at": "2026-12-17 09:18:12",
+  "last_percent": "78.57",
+  "last_checked_at": "2026-12-17 17:40:54",
   "subjects": {
+    "Managerial Economics and Financial Analysis": {
+      "held": 2,
+      "present": 1,
+      "percent": "50.0"
+    },
     "Probability & Statistics": {
       "held": 4,
       "present": 3,
