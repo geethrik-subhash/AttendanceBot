@@ -1,11 +1,11 @@
 {
-  "last_percent": "75",
-  "last_checked_at": "2026-12-19 03:57:04",
+  "last_percent": "73.68",
+  "last_checked_at": "2026-12-19 11:31:00",
   "subjects": {
     "Managerial Economics and Financial Analysis": {
-      "held": 2,
+      "held": 3,
       "present": 1,
-      "percent": "50.0"
+      "percent": "33.3"
     },
     "Probability & Statistics": {
       "held": 5,
@@ -18,9 +18,9 @@
       "percent": "100.0"
     },
     "Database Management Systems": {
-      "held": 4,
-      "present": 3,
-      "percent": "75.0"
+      "held": 5,
+      "present": 4,
+      "percent": "80.0"
     },
     "Software Engineering": {
       "held": 2,
