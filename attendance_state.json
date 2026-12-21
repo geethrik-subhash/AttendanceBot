@@ -1,6 +1,6 @@
 {
-  "last_percent": "74.36",
-  "last_checked_at": "2026-12-21 04:03:27",
+  "last_percent": "77.78",
+  "last_checked_at": "2026-12-21 14:18:32",
   "subjects": {
     "Managerial Economics and Financial Analysis": {
       "held": 3,
@@ -8,9 +8,9 @@
       "percent": "33.3"
     },
     "Probability & Statistics": {
-      "held": 5,
-      "present": 4,
-      "percent": "80.0"
+      "held": 6,
+      "present": 5,
+      "percent": "83.3"
     },
     "Operating Systems": {
       "held": 3,
@@ -18,9 +18,9 @@
       "percent": "100.0"
     },
     "Database Management Systems": {
-      "held": 5,
-      "present": 4,
-      "percent": "80.0"
+      "held": 6,
+      "present": 5,
+      "percent": "83.3"
     },
     "Software Engineering": {
       "held": 2,
@@ -28,8 +28,8 @@
       "percent": "100.0"
     },
     "Environmental Science": {
-      "held": 2,
-      "present": 2,
+      "held": 3,
+      "present": 3,
       "percent": "100.0"
     },
     "Operating Systems lab": {
@@ -43,8 +43,8 @@
       "percent": "50.0"
     },
     "Full Stack Development-I": {
-      "held": 3,
-      "present": 3,
+      "held": 6,
+      "present": 6,
       "percent": "100.0"
     },
     "Design Thinking& Innovation": {
