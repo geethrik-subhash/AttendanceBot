@@ -1,6 +1,6 @@
 {
-  "last_percent": "80.77",
-  "last_checked_at": "2026-12-23 09:35:51",
+  "last_percent": "82.14",
+  "last_checked_at": "2026-12-23 18:41:09",
   "subjects": {
     "Managerial Economics and Financial Analysis": {
       "held": 3,
@@ -8,13 +8,13 @@
       "percent": "33.3"
     },
     "Probability & Statistics": {
-      "held": 7,
-      "present": 6,
-      "percent": "85.7"
+      "held": 8,
+      "present": 7,
+      "percent": "87.5"
     },
     "Operating Systems": {
-      "held": 4,
-      "present": 4,
+      "held": 5,
+      "present": 5,
       "percent": "100.0"
     },
     "Database Management Systems": {
@@ -28,8 +28,8 @@
       "percent": "100.0"
     },
     "Environmental Science": {
-      "held": 3,
-      "present": 3,
+      "held": 4,
+      "present": 4,
       "percent": "100.0"
     },
     "Operating Systems lab": {
@@ -53,8 +53,8 @@
       "percent": "50.0"
     },
     "SELF LEARNING": {
-      "held": 1,
-      "present": 1,
+      "held": 2,
+      "present": 2,
       "percent": "100.0"
     }
   }
