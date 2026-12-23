@@ -1,6 +1,6 @@
 {
-  "last_percent": "80.39",
-  "last_checked_at": "2026-12-23 01:03:04",
+  "last_percent": "80.77",
+  "last_checked_at": "2026-12-23 09:35:51",
   "subjects": {
     "Managerial Economics and Financial Analysis": {
       "held": 3,
@@ -23,8 +23,8 @@
       "percent": "83.3"
     },
     "Software Engineering": {
-      "held": 3,
-      "present": 3,
+      "held": 4,
+      "present": 4,
       "percent": "100.0"
     },
     "Environmental Science": {
