@@ -1,6 +1,6 @@
 {
-  "last_percent": "82.14",
-  "last_checked_at": "2026-12-24 01:13:17",
+  "last_percent": "76.67",
+  "last_checked_at": "2026-12-24 09:52:33",
   "subjects": {
     "Managerial Economics and Financial Analysis": {
       "held": 3,
@@ -23,9 +23,9 @@
       "percent": "83.3"
     },
     "Software Engineering": {
-      "held": 4,
+      "held": 5,
       "present": 4,
-      "percent": "100.0"
+      "percent": "80.0"
     },
     "Environmental Science": {
       "held": 4,
@@ -48,9 +48,9 @@
       "percent": "100.0"
     },
     "Design Thinking& Innovation": {
-      "held": 6,
+      "held": 9,
       "present": 3,
-      "percent": "50.0"
+      "percent": "33.3"
     },
     "SELF LEARNING": {
       "held": 2,
