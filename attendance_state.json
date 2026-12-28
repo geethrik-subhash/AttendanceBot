@@ -1,6 +1,6 @@
 {
-  "last_percent": "76.56",
-  "last_checked_at": "2026-12-28 00:36:03",
+  "last_percent": "77.94",
+  "last_checked_at": "2026-12-28 10:52:57",
   "subjects": {
     "Managerial Economics and Financial Analysis": {
       "held": 5,
@@ -28,8 +28,8 @@
       "percent": "80.0"
     },
     "Environmental Science": {
-      "held": 4,
-      "present": 4,
+      "held": 5,
+      "present": 5,
       "percent": "100.0"
     },
     "Operating Systems lab": {
@@ -43,8 +43,8 @@
       "percent": "50.0"
     },
     "Full Stack Development-I": {
-      "held": 6,
-      "present": 6,
+      "held": 9,
+      "present": 9,
       "percent": "100.0"
     },
     "Design Thinking& Innovation": {
